@@ -116,7 +116,7 @@ fun AboutScreen(onBack: () -> Unit) {
                 )
                 Spacer(modifier = Modifier.height(8.dp))
                 Text(
-                    "Designed & Developed by Niranjan.K",
+                    "Designed & Developed by ${com.niranjan.auroralivepaper.util.AuthorSignature.name()}",
                     color = com.niranjan.auroralivepaper.ui.theme.AuroraTokens.TextTertiary,
                     fontSize = 12.sp,
                     fontWeight = FontWeight.Medium
